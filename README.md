@@ -1,6 +1,6 @@
 # Sachin Barkade — Portfolio
 
-Personal portfolio of Sachin Barkade, Cloud · DevOps · SRE Engineer.
+Personal portfolio of Sachin Barkade, DevOps Engineer.
 
 Plain HTML, CSS and JavaScript — no build step. Open `index.html` in a browser, or host the folder on GitHub Pages.
 
