@@ -6,7 +6,7 @@ window.PORTFOLIO = {
   location: 'Hyderabad, India', email: 'sachinbarkade01@gmail.com',
   accent: '#ed2444', portrait: 'assets/portrait.jpg', alternatePortrait: '',
   links: {whatsapp:'',instagram:'',linkedin:'https://www.linkedin.com/in/sachin60',github:'https://github.com/sachin24284'},
-  resume: 'assets/Sachin_Barkade_Resume.pdf',
+  resume: 'assets/Sachin_Resume_DevOps.pdf',
   about: 'I am a DevOps Engineer at Blackbaud in Hyderabad, where I build CI/CD pipelines and automate cloud infrastructure across AWS and Azure. I started in systems support, moved into Azure cloud engineering, and now work on infrastructure as code with Terraform, containerized workloads on Kubernetes with Helm and Argo CD, scripting in Python, Bash and PowerShell, and monitoring with Grafana, Prometheus and Splunk. I also lead and mentor a team of 5 engineers.',
   services: [
     {title:'Cloud Infrastructure & IaC',detail:'Provisioning and operating AWS and Azure infrastructure with Terraform, Ansible, CloudFormation and Bicep: virtual machines, networking, storage, VM Scale Sets, backup and site recovery.'},
